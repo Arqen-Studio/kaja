@@ -51,7 +51,8 @@ const MenuPage: React.FC = () => {
                   <span
                     className="absolute"
                     style={{
-                      color: "#ffffff",
+                      // Same cream as the names baked into the original card images
+                      color: "#FCF7F5",
                       top: "0",
                       left: "2.4cqw",
                       right: "2.4cqw",
