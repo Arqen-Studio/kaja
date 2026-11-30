@@ -107,8 +107,8 @@ function About() {
           className="mx-auto flex w-full max-w-[1182px] h-auto md:h-[425px] flex-col overflow-hidden border border-[#32341D] dark:border-[#D6B283] md:flex-row"
         >
           <img
-            src="/png/about-3.png"
-            alt="vision"
+            src="/png/about-building.jpg"
+            alt="KAJA by Numa building at night"
             className="relative z-20 h-full w-full object-cover object-center md:max-w-[593px]"
           />
           <div className="relative z-10 flex w-full items-center justify-center p-6 md:ml-6 md:py-12 md:max-w-[600px] md:pr-10">
