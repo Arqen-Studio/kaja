@@ -37,8 +37,6 @@ export type CategoryData = {
   card?: string;
   /** Name drawn over the card photo, for photos that don't have it baked in */
   cardTitle?: string;
-  /** Stronger shadow behind cardTitle, for photos with a light top-left */
-  lightCardTop?: boolean;
   /** Header image on the category page. Optional. */
   image?: string;
   imageHeight?: number;
@@ -184,7 +182,6 @@ export const MENU_DATA: Record<string, CategoryData> = {
     // 'Nduja & Ricotta (card) and Mortadella & Pistachio (header) — both on the current menu
     card: "/png/menu/pizza-card.jpg",
     cardTitle: "Pizza",
-    lightCardTop: true,
     image: "/png/menu/pizza-header.jpg",
     imageHeight: 756,
     sectionTitle: "Tradition Meets Creativity",
@@ -333,7 +330,6 @@ export const MENU_DATA: Record<string, CategoryData> = {
     subtitle: "Zero-proof, full flavour",
     card: "/png/menu/mocktails.jpg",
     cardTitle: "Mocktails & Soft Drinks",
-    lightCardTop: true,
     image: "/png/menu/mocktails.jpg",
     imageHeight: 756,
     sectionTitle: "Crafted Without Compromise",

@@ -10,7 +10,6 @@ const CARDS = Object.entries(MENU_DATA).map(([slug, c]) => ({
   title: c.title,
   // Draw the name for photos without it baked in, and for text-only placeholder cards
   overlay: c.cardTitle ?? (c.card ? undefined : c.title),
-  lightTop: c.lightCardTop,
 }));
 
 const MenuPage: React.FC = () => {
@@ -28,7 +27,7 @@ const MenuPage: React.FC = () => {
 
       <div className="mx-auto w-full px-6 md:px-[3vw]">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-          {CARDS.map(({ src, slug, title, overlay, lightTop }, index) => (
+          {CARDS.map(({ src, slug, title, overlay }, index) => (
             <motion.div
               key={slug}
               initial={{ y: 80, opacity: 0 }}
@@ -60,10 +59,6 @@ const MenuPage: React.FC = () => {
                       fontWeight: 400,
                       fontSize: "11.2cqw",
                       lineHeight: "110%",
-                      // Keeps the name readable over bright photos (e.g. the backlit spirits shelf)
-                      textShadow: lightTop
-                        ? "0 0 2px rgba(0,0,0,0.35), 0 1px 18px rgba(0,0,0,0.55)"
-                        : "0 1px 14px rgba(0,0,0,0.45)",
                     }}
                   >
                     {overlay}
