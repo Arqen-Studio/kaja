@@ -211,7 +211,7 @@ export const MENU_DATA: Record<string, CategoryData> = {
     titleLines: ["Dessert", "Menu"],
     subtitle: "Sweet finales",
     card: "/png/menu/dessert.png",
-    image: "/png/menu/dessert-menu.png",
+    image: "/png/menu/dessert-header.jpg",
     imageHeight: 770,
     sectionTitle: "A Sweet Ending to the Journey",
     leftText: ["Refined, indulgent, and", "beautifully balanced, our", "desserts are designed to leave a", "lasting impression."],
