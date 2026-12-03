@@ -236,8 +236,9 @@ export const MENU_DATA: Record<string, CategoryData> = {
     title: "Cocktail Menu",
     titleLines: ["Cocktail", "Menu"],
     subtitle: "Crafted to sip",
-    card: "/png/menu/cocktails.png",
-    image: "/png/menu/cocktail-menu.png",
+    card: "/png/menu/cocktails-card.jpg",
+    cardTitle: "Cocktails",
+    image: "/png/menu/cocktails-header.jpg",
     imageHeight: 756,
     sectionTitle: "Mixed with Creativity and Intention",
     leftText: ["Inspired by global influences", "and crafted with precision, each", "cocktail offers its own unique", "expression."],
@@ -329,9 +330,9 @@ export const MENU_DATA: Record<string, CategoryData> = {
     title: "Mocktails & Soft Drinks",
     titleLines: ["Mocktails &", "Soft Drinks"],
     subtitle: "Zero-proof, full flavour",
-    card: "/png/menu/mocktails.jpg",
+    card: "/png/menu/mocktails-card.jpg",
     cardTitle: "Mocktails & Soft Drinks",
-    image: "/png/menu/mocktails.jpg",
+    image: "/png/menu/mocktails-header.jpg",
     imageHeight: 756,
     sectionTitle: "Crafted Without Compromise",
     leftText: ["Layered, vibrant, and made with", "the same care as our cocktails."],
@@ -544,7 +545,7 @@ Gentlemen Jack | 260 / 3.730
         section: "Single Malt Scotch Whisky",
         compact: true,
         items: list(`
-The Belvenie 12YO | 470 / 6.460
+The Belvenie 12 YO | 470 / 6.460
 The Glenlivet 12 YO | 190 / 2.465
 Dalwhinnie 15 YO | 325 / 4.370
 Glenfiddich 12 YO | 300 / 4.065
